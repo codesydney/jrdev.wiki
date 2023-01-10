@@ -53,9 +53,8 @@ jrdev.au is just our platform, majority of the work will be done behind the scen
   - Ability to view jobseekers and contact them 
 - Admin 
   - Ability to be able to view both sides 
-- TBD: Do we want to list job ads from companies without accounts (e.g. pulling straight from Seek)???
 
 ## Go to market plan 
-- Agree on what the key milestones or certification badfges are for Code.Sydney certification, and incorporate into development 
+- Agree on what the key milestones or certification badges are for Code.Sydney certification, and incorporate into development 
 - Cold outreach to a small handful of recruiters via LinkedIn to get initial feedback 
 - Post expression of interest via LinkedIn, increase LinkedIn outbound to more recruiters 
