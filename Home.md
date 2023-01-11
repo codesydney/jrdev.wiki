@@ -40,6 +40,9 @@ jrdev.au is just our platform, majority of the work will be done behind the scen
 * Perhaps pay-as-you-feel model in the future but this can be revisited post-MVP  
 
 # App Details
+## High Level Diagram
+![jrdev](https://user-images.githubusercontent.com/7553347/211772388-6b84bc54-f69f-4e07-a462-45f1b56bad7c.png)
+
 ## Proposed key features 
 - Logins for Jobseekers, Hiring Managers, and admin 
 - Jobseeker
